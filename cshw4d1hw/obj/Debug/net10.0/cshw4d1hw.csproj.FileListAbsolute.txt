@@ -1,0 +1,14 @@
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\bin\Debug\net10.0\cshw4d1hw.exe
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\bin\Debug\net10.0\cshw4d1hw.deps.json
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\bin\Debug\net10.0\cshw4d1hw.runtimeconfig.json
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\bin\Debug\net10.0\cshw4d1hw.dll
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\bin\Debug\net10.0\cshw4d1hw.pdb
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.AssemblyInfoInputs.cache
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.AssemblyInfo.cs
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.csproj.CoreCompileInputs.cache
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.dll
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\refint\cshw4d1hw.dll
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.pdb
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\cshw4d1hw.genruntimeconfig.cache
+C:\Users\пк\Desktop\cshw4d1hw\cshw4d1hw\obj\Debug\net10.0\ref\cshw4d1hw.dll
